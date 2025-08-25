@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.bg-running{
+    animation: bg-run 2s infinite linear ;
+    background-repeat: 2;
+}
+
+@keyframes bg-run {
+    from{
+        background-position: 0px;
+    }
+    to{
+        background-position: 500px;
+    }
+}
